@@ -1,0 +1,157 @@
+@charset "utf-8";
+/* タグ */
+html {
+	overflow-y:scroll;
+	font-size: 14px;
+	font-family: "メイリオ", Arial, sans-serif;
+}
+body {
+	margin: 0px;
+	padding: 0px;
+	background-color: #D0D0FF;
+}
+table {
+	table-layout: fixed;
+	border-collapse: collapse;
+	border-spacing: 0px;
+}
+table img{
+	vertical-align:top;
+}
+h2 {
+	font-size: large;
+	border-left: 5px solid #04AC52;
+	padding: 0px 0px 0px 5px;
+}
+
+/* 共通 */
+#contents {
+	margin: 0px auto;
+	padding: 0px;
+	width: 1000px;
+	background-color: #FFFFFF;
+}
+
+#header {
+	padding: 10px 0px 0px 0px;
+	width: 100%;
+	background-color: #12188C;
+	text-align: center;
+}
+
+#footer {
+	margin: 10px 40px 0px 40px;
+	border-top: 1px solid #C0C0C0;
+	text-align: center;
+}
+
+.clear-block {
+	clear: both;
+}
+.bold {
+	font-weight: bold;
+}
+.center {
+	text-align: center;
+}
+.center-block {
+	margin: 0px auto;
+}
+
+.title {
+	margin: 0px 100px;
+	padding: 6px 20px 3px 20px;
+	background-color: #E0E0FF;
+	font-size: large;
+	font-weight: bold;
+	text-align: center;
+	border: 1px solid #909090;
+	-webkit-box-shadow: #909090 3px 3px 3px ;
+	-moz-box-shadow: #909090 3px 3px 3px ;
+	box-shadow: #909090 3px 3px 3px ;
+}
+.desc {
+	margin: 0px 100px;
+	padding: 10px 20px;
+	background-color: #F0F0FF;
+	border: 1px solid #909090;
+	-webkit-box-shadow: #909090 3px 3px 3px ;
+	-moz-box-shadow: #909090 3px 3px 3px ;
+	box-shadow: #909090 3px 3px 3px ;
+}
+
+.section {
+	margin: 10px auto 5px auto;
+	width:400px;
+	border-top: 2px solid #800000;
+	border-bottom: 2px solid #800000;
+	text-align: center;
+	font-weight: bold;
+}
+
+/* 個別 */
+/* メニュー */
+div#menu {
+	margin : 1px 0px;
+	background-color: #303030;
+	width: 100%;
+	height: auto;
+}
+div#menu ul {
+	margin: 0px;
+	padding: 0px;
+	list-style-type: none;
+	background-color: #303030;
+}
+div#menu li{ 
+	position: relative;
+	float: left;
+	color: #FF8080;
+	border-right: 1px solid #C0C0C0;
+	background-color: #303030;
+}
+div#menu li span{ 
+	margin: 0px 3px;
+	padding: 0px 3px;
+}
+div#menu li a{
+	margin: 0px 3px;
+	padding: 0px 3px;
+	text-decoration: none;
+	color: #FFFFFF;
+}
+div#menu li a:hover{
+	text-decoration: underline;
+}
+
+div#menu li ul{ 
+	display: none;
+	list-style: none;
+	position: absolute;
+	z-index: 9999;
+	top: 100%;
+	left: 0;
+	margin: 0;
+	padding: 0;
+
+}
+div#menu li ul li{
+	width: 300px;
+}
+div#menu li:hover ul{ 
+	display: block;
+}
+
+/* 一覧表 */
+div.hyo {
+	margin: 10px 100px;
+}
+
+div.hyo table {
+	width: 100%;
+}
+
+div.hyo td {
+	border: solid 1px #303030;
+	padding: 0px 0px 0px 10px;
+}

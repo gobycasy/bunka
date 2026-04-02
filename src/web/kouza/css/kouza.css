@@ -1,0 +1,215 @@
+@charset "utf-8";
+/* 全体 */
+html {
+	overflow-y:scroll;
+	font-family: "メイリオ", Arial, sans-serif;
+}
+body {
+	margin: 0px;
+	padding: 0px;
+	background-color: #D0D0FF;
+}
+
+#contents {
+	margin: 0px auto;
+	padding: 0px;
+	width: 800px;
+	min-width: 800px;
+	background-color: #FFFFFF;
+}
+/*
+}
+@media screen and (min-width:801px) {
+@media screen and (max-width:800px) {
+#contents {
+	margin: 0px auto;
+	padding: 0px;
+	width: 100%;
+	background-color: #FFFFFF;
+}
+}
+*/
+/* ヘッダ */
+#header.kouza {
+	padding: 3px 0px;
+	height: 50px;
+	background-color: #8080FF;
+	background-image: -moz-linear-gradient(top, #888, #333);
+	background-image: -webkit-gradient(linear, left top, left bottom, color-stop(1.0, #8080FF), color-stop(0.0, #0000CC));
+	text-align: left;
+}
+#header.kouza img {
+	border: none;
+	vertical-align: bottom;
+}
+#kouza-logo {
+	float: left;
+	padding: 0px 0px 0px 3px;
+}
+
+#kouza-title {
+	padding: 5px 10px;
+	font-size: xx-large;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-shadow:1px 1px 1px #C0C0C0;
+	text-align:center;
+}
+#kouza-title a {
+	color: #FFFFFF;
+	text-decoration: none;
+	text-shadow:1px 1px 1px #C0C0C0;
+}
+#kouza-title a:hover {
+	color: #FFC0C0;
+	text-decoration: underline;
+}
+
+#kouza-term {
+	float: right;
+	padding: 12px 10px 0px 0px;
+}
+#kouza-term-text {
+	float: right;
+	padding: 5px 10px 3px 10px;
+	background-color: #2020FF;
+	color: #FFFFFF;
+	font-size: large;
+	line-height: 20px;
+	font-weight: bold;
+	border: 1px solid #FFFFFF;
+}
+
+#kouza-alert {
+	padding: 5px 10px;
+	font-size: x-large;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-shadow:1px 1px 1px #C0C0C0;
+	text-align:center;
+	background-color: #FF80FF;
+}
+
+.block {
+	margin: 5px;
+	float: left;
+	width: 620px;
+}
+.block ul {
+	list-style-type: square;
+}
+
+/* 個別 */
+/* サイドメニュー */
+div#sidemenu {
+	clear: both;
+	float: left;
+	background-color: #E0E0FF;
+	width: 170px;
+	font-size: 14px;
+}
+div#sidemenu ul { 
+	margin: 0px;
+	padding: 5px 0px 0px 0px;
+	list-style-type: none;
+}
+div#sidemenu li{ 
+	margin: 0px;
+	padding: 0px;
+}
+div#sidemenu li{
+	margin: 0px 5px;
+	padding: 0px;
+	color: #993300;
+}
+div#sidemenu li a{
+	text-decoration: none;
+	color: #202080;
+}
+div#sidemenu li a:hover{
+	color: #800000;
+	text-decoration: underline;
+}
+div#sidemenu li.area { 
+	background-color: #8080FF;
+	color: #FFFFFF;
+	font-weight: bold;
+}
+
+/* 講座 */
+div.kouza-name-area {
+	height: 62px;
+	color: #FFFFFF;
+	background-color: #2020FF;
+	border: solid 1px #0000CC;
+}
+div.kouza-name {
+	margin-top: 10px;
+	font-size: xx-large;
+	font-weight: bold;
+	text-align: center;
+}
+div.kouza-type {
+	float: right;
+	margin: 1px;
+}
+div.kouza-contents {
+	margin: 0px 20px 0px 20px;
+}
+div.kouza-contents table {
+	margin: 0px 10px;
+}
+div.kouza-contents table tr td {
+	vertical-align: top;
+	padding: 10px 10px;
+}
+div.koushi-photo {
+	float: left;
+	margin: 0px;
+}
+div.koushi-area {
+	float: left;
+	margin: 0px 0px;
+	padding: 0px 0px;
+}
+div.koushi-name {
+	font-weight: bold;
+}
+div.kouza-chapter {
+	clear: both;
+	margin: 10px 0px 5px 0px;
+	padding: 0px 0px 0px 5px;
+	font-size: large;
+	font-weight: bold;
+	color: #202020;
+	text-shadow:1px 1px 1px #C0C0C0;
+	border-left: solid 5px #04AC52;
+}
+div.kouza-msg {
+	width: 400px;
+	float: left;
+	margin: 10px 10px;
+	padding: 10px 10px;
+	border-top: 3px double #C0C0C0;
+	border-bottom: 3px double #C0C0C0;
+	text-align: center;
+}
+div.kouza-area {
+	float: left;
+	width: 300px;
+}
+.topic {
+	background: #FFC0C0;
+	border: 2px solid #FF8080;
+	float: right;
+	text-align: center:
+	border-radius: 10px;        /* CSS3草案 */  
+	-webkit-border-radius: 10px;    /* Safari,Google Chrome用 */  
+	-moz-border-radius: 10px;   /* Firefox用 */  
+}
+
+#footer {
+	clear: both;
+	border-top: 1px solid #C0C0C0;
+	text-align: center;
+}
